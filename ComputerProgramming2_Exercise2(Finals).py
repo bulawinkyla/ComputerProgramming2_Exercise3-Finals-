@@ -8,7 +8,7 @@ try:
     with open("notes.txt", "r") as file:
         content = file.read()
         print(content)
-
+        
     new_message = input("Enter a new message: ")
 
     with open("notes.txt", "a") as file:
